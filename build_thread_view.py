@@ -445,7 +445,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
   <script>
     const DATA = __DATA_JSON__;
-    const st = { view: 'films', city: '', lang: '', maxKm: 80, range: 'all', date: '', showAll: false };
+    const st = { view: 'films', city: '', lang: 'en', maxKm: 80, range: 'all', date: '', showAll: false };
     const CAT_COL = {
       cineclub: 'var(--chart-2, #10b981)',
       arthouse: 'var(--chart-1, #f59e0b)',
@@ -675,6 +675,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       const lbl = DATA.films.find(f => f.lang === l).lang_label;
       document.getElementById('s-lang').insertAdjacentHTML('beforeend', `<option value="${l}">${lbl}</option>`);
     }
+    if (!langs.includes(st.lang)) st.lang = '';
+    document.getElementById('s-lang').value = st.lang;
 
     document.getElementById('s-city').addEventListener('change', e => { st.city = e.target.value; render(); });
     document.getElementById('s-lang').addEventListener('change', e => { st.lang = e.target.value; render(); });

@@ -823,7 +823,7 @@
       view: 'films',
       search: '',
       city: '',
-      lang: '',
+      lang: 'en',
       cat: '',
       maxKm: 80,
       range: 'all',
@@ -928,6 +928,8 @@
         opt.textContent = lbl;
         langSel.appendChild(opt);
       }
+      if (!langs.includes(state.lang)) state.lang = '';
+      langSel.value = state.lang;
     }
 
     function renderRadar(flatSessions) {
