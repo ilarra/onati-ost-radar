@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:49:13+00:00",
+  "generated_at": "2026-12-20T14:52:13+00:00",
   "origin": {
     "name": "Oñati",
     "lat": 43.0333,
@@ -10,10 +10,10 @@
   "window_end": "2027-01-19",
   "window_days": 30,
   "summary": {
-    "film_count": 28,
-    "session_count": 224,
-    "venue_count": 28,
-    "city_count": 14,
+    "film_count": 31,
+    "session_count": 227,
+    "venue_count": 30,
+    "city_count": 16,
     "closest_km": 9.4
   },
   "sources": [
@@ -56,8 +56,8 @@
     {
       "source": "kulturklik",
       "ok": true,
-      "films": 17,
-      "sessions": 17
+      "films": 20,
+      "sessions": 20
     },
     {
       "source": "sade_vos",
@@ -102,6 +102,18 @@
       "url": "https://www.ermua.es/",
       "distance_km": 18.4,
       "id": "ermua_antzokia"
+    },
+    "zugaza_durango": {
+      "name": "Cine Zugaza (CineClub Durango)",
+      "city": "Durango",
+      "region": "Bizkaia",
+      "lat": 43.1712,
+      "lon": -2.6319,
+      "drive_min": 31,
+      "category": "cineclub",
+      "url": "https://www.zugazazinema.com/",
+      "distance_km": 23.2,
+      "id": "zugaza_durango"
     },
     "artium_vitoria": {
       "name": "Artium Museoa (Filmoteka)",
@@ -247,18 +259,6 @@
       "distance_km": 49.1,
       "id": "cinesa_garbera"
     },
-    "bellas_artes_bilbao": {
-      "name": "Museo de Bellas Artes (Filmoteka)",
-      "city": "Bilbao",
-      "region": "Bizkaia",
-      "lat": 43.2657,
-      "lon": -2.9378,
-      "drive_min": 55,
-      "category": "filmoteca",
-      "url": "https://www.filmoteka.eus/es/programacion",
-      "distance_km": 49.5,
-      "id": "bellas_artes_bilbao"
-    },
     "cineclub_fas_bilbao": {
       "name": "Salón Indautxu (Cineclub Fas)",
       "city": "Bilbao",
@@ -270,6 +270,18 @@
       "url": "https://www.cineclubfas.com/",
       "distance_km": 49.5,
       "id": "cineclub_fas_bilbao"
+    },
+    "bellas_artes_bilbao": {
+      "name": "Museo de Bellas Artes (Filmoteka)",
+      "city": "Bilbao",
+      "region": "Bizkaia",
+      "lat": 43.2657,
+      "lon": -2.9378,
+      "drive_min": 55,
+      "category": "filmoteca",
+      "url": "https://www.filmoteka.eus/es/programacion",
+      "distance_km": 49.5,
+      "id": "bellas_artes_bilbao"
     },
     "cinesa_zubiarte": {
       "name": "Cinesa Zubiarte",
@@ -342,6 +354,18 @@
       "url": "https://www.getxo.eus/",
       "distance_km": 59.4,
       "id": "muxikebarri_getxo"
+    },
+    "serantes_santurtzi": {
+      "name": "Serantes Kultur Aretoa (Cine Club)",
+      "city": "Santurtzi",
+      "region": "Bizkaia",
+      "lat": 43.3292,
+      "lon": -3.032,
+      "drive_min": 64,
+      "category": "cineclub",
+      "url": "https://www.serantes.com/",
+      "distance_km": 59.8,
+      "id": "serantes_santurtzi"
     },
     "ocine_mendibil": {
       "name": "Ocine Mendibil",
@@ -2454,6 +2478,40 @@
       ]
     },
     {
+      "id": "succeder-questa-notte",
+      "title": "Succederà Questa Notte",
+      "title_es": "Cineclub de Bergara: \"SUCCEDERÀ QUESTA NOTTE\"",
+      "year": null,
+      "origin": "",
+      "lang": "it",
+      "runtime": null,
+      "genre": "Cineclub de Bergara",
+      "score": null,
+      "is_new": false,
+      "poster": "https://opendata.euskadi.eus/contenidos/evento/2026112710250599/es_def/images/26.jpg",
+      "synopsis": "Matteo juega un partido de tenis cuando una mujer vestida de novia irrumpe en la pista. Es Greta. Ella se quita los zapatos, coge una raqueta y le propone jugar. Durante siete años, Matteo no dejará de pensar en esa mujer. Mientras ambos recorren sus caminos y vidas paralelas,…",
+      "info_url": "https://seminarixoa.eus/es/gertaera/succedera-ques/",
+      "sessions": [
+        {
+          "venue_id": "seminarixoa_bergara",
+          "date": "2026-12-30",
+          "time": "20:00",
+          "version": "VOSE / JBA",
+          "ticket_url": "https://seminarixoa.eus/es/gertaera/succedera-ques/",
+          "source": "Kulturklik (Euskadi Open Data)",
+          "cycle": "Cineclub de Bergara"
+        }
+      ],
+      "lang_label": "Italian",
+      "min_distance_km": 9.4,
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
+      "session_count": 1,
+      "cities": [
+        "Bergara"
+      ]
+    },
+    {
       "id": "perdida-de-equilibrio",
       "title": "Pérdida de equilibrio (Utrata równowagi, Polonia, 2024)",
       "title_es": "Pérdida de equilibrio (Utrata równowagi, Polonia, 2024)",
@@ -2620,6 +2678,40 @@
       "session_count": 1,
       "cities": [
         "Barakaldo"
+      ]
+    },
+    {
+      "id": "memento",
+      "title": "Memento",
+      "title_es": "CineClub de Durango: \"MEMENTO\" (A continuación, charla con Irati Cubero)",
+      "year": null,
+      "origin": "",
+      "lang": "en",
+      "runtime": null,
+      "genre": "CineClub de Durango",
+      "score": null,
+      "is_new": false,
+      "poster": "https://opendata.euskadi.eus/contenidos/evento/2026121809061360/es_def/images/Untitled1.jpg",
+      "synopsis": "Screened at Cine Zugaza (CineClub Durango) (CineClub de Durango).",
+      "info_url": "https://www.instagram.com/p/DhFPOKftujZ/?bqrl=MWM5dzU2d2J4cnQydQ%3D%3D",
+      "sessions": [
+        {
+          "venue_id": "zugaza_durango",
+          "date": "2027-01-13",
+          "time": "19:00",
+          "version": "VOSE / JBA",
+          "ticket_url": "https://www.instagram.com/p/DhFPOKftujZ/?bqrl=MWM5dzU2d2J4cnQydQ%3D%3D",
+          "source": "Kulturklik (Euskadi Open Data)",
+          "cycle": "CineClub de Durango"
+        }
+      ],
+      "lang_label": "English",
+      "min_distance_km": 23.2,
+      "first_date": "2027-01-13",
+      "last_date": "2027-01-13",
+      "session_count": 1,
+      "cities": [
+        "Durango"
       ]
     },
     {
@@ -2853,6 +2945,40 @@
       "session_count": 1,
       "cities": [
         "Getxo"
+      ]
+    },
+    {
+      "id": "coward",
+      "title": "Coward",
+      "title_es": "Cine Club Santurtzi 2026-2027: \"COWARD\"",
+      "year": null,
+      "origin": "",
+      "lang": "fr",
+      "runtime": null,
+      "genre": "Cine Club Santurtzi 2026-2027",
+      "score": null,
+      "is_new": false,
+      "poster": "https://opendata.euskadi.eus/contenidos/evento/2026092910021167/es_def/images/9.jpg",
+      "synopsis": "Año: 2026 Duración: 127’ Sesiones: 18:00; 21:00 País: Bélgica, Francia, Países Bajos Dirección: Lukas Dhont Guion: Lukas Dhont, Angelo Tijssens Reparto: Emmanuel Macchia, Valentin Campagne, Jonas Wertz, Jef Jacobs Sinopsis: Dos soldados de la Primera Guerra Mundial encuentran…",
+      "info_url": "https://www.serantes.com/wp-content/uploads/2026/09/CINECLUB_2026-1.pdf",
+      "sessions": [
+        {
+          "venue_id": "serantes_santurtzi",
+          "date": "2027-01-14",
+          "time": "18:00",
+          "version": "VOSE / JBA",
+          "ticket_url": "https://www.serantes.com/wp-content/uploads/2026/09/CINECLUB_2026-1.pdf",
+          "source": "Kulturklik (Euskadi Open Data)",
+          "cycle": "Cine Club Santurtzi 2026-2027"
+        }
+      ],
+      "lang_label": "French",
+      "min_distance_km": 59.8,
+      "first_date": "2027-01-14",
+      "last_date": "2027-01-14",
+      "session_count": 1,
+      "cities": [
+        "Santurtzi"
       ]
     },
     {

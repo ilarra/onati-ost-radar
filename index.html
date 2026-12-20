@@ -532,8 +532,20 @@
     }
     .time-pills {
       display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .day-times {
+      display: flex;
       flex-wrap: wrap;
-      gap: 5px;
+      align-items: center;
+      gap: 4px;
+    }
+    .day-tag {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      color: var(--muted);
+      min-width: 78px;
     }
     .pill {
       display: inline-flex;
@@ -541,7 +553,7 @@
       gap: 4px;
       font-family: var(--mono);
       font-size: 11px;
-      padding: 3px 8px;
+      padding: 2px 7px;
       border-radius: 6px;
       background: var(--surface-2);
       border: 1px solid var(--border);
@@ -553,7 +565,17 @@
       color: var(--gold);
       background: var(--gold-soft);
     }
-    .pill .p-day { color: var(--muted); font-size: 10px; }
+    .expand-all-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 12px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .expand-all-btn:hover { border-color: var(--gold); color: var(--gold); }
     .more-btn {
       align-self: flex-start;
       background: none;
@@ -800,10 +822,13 @@
     </section>
 
     <div class="view-bar">
-      <div class="tabs">
-        <button class="tab-btn active" data-view="films">By Film</button>
-        <button class="tab-btn" data-view="agenda">By Date (Agenda)</button>
-        <button class="tab-btn" data-view="venues">By Venue</button>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+        <div class="tabs">
+          <button class="tab-btn active" data-view="films">By Film</button>
+          <button class="tab-btn" data-view="agenda">By Date (Agenda)</button>
+          <button class="tab-btn" data-view="venues">By Venue</button>
+        </div>
+        <button class="expand-all-btn" id="expand-all-btn">Expand all cinemas</button>
       </div>
       <div class="result-summary" id="result-summary"></div>
     </div>
@@ -829,6 +854,7 @@
       range: 'all',
       selectedDate: '',
       expandedFilms: new Set(),
+      expandAll: false,
     };
 
     const CAT_COLORS = {
@@ -1069,7 +1095,7 @@
         const sortedVenues = [...byVenue.entries()].sort(
           (a, b) => DATA.venues[a[0]].distance_km - DATA.venues[b[0]].distance_km
         );
-        const expanded = state.expandedFilms.has(f.id);
+        const expanded = state.expandAll || state.expandedFilms.has(f.id);
         const visibleVenues = expanded ? sortedVenues : sortedVenues.slice(0, 3);
         const hiddenCount = sortedVenues.length - visibleVenues.length;
 
@@ -1081,18 +1107,25 @@
 
         const venueHtml = visibleVenues.map(([vid, sess]) => {
           const v = DATA.venues[vid];
-          const maxPills = expanded ? sess.length : 5;
-          const pills = sess.slice(0, maxPills).map(s =>
-            `<a class="pill" href="${s.ticket_url}" target="_blank" rel="noopener"><span class="p-day">${fmtDateShort(s.date)}</span>${s.time}</a>`
-          ).join('');
-          const extraPills = sess.length > maxPills ? `<span class="pill" style="color:var(--muted)">+${sess.length - maxPills} more</span>` : '';
+          // Group all showtimes by date so zero showtimes are ever truncated
+          const byDate = new Map();
+          for (const s of sess) {
+            if (!byDate.has(s.date)) byDate.set(s.date, []);
+            byDate.get(s.date).push(s);
+          }
+          const rows = [...byDate.entries()].map(([iso, daySess]) => {
+            const tPills = daySess.map(s =>
+              `<a class="pill" href="${s.ticket_url}" target="_blank" rel="noopener">${s.time}</a>`
+            ).join('');
+            return `<div class="day-times"><span class="day-tag">${fmtDateShort(iso)}</span>${tPills}</div>`;
+          }).join('');
           return `
             <div class="venue-row">
               <div class="venue-hdr">
                 <span class="venue-name">${v.name} <span class="venue-city">· ${v.city}</span></span>
                 <span class="venue-dist">${v.distance_km} km · ~${v.drive_min}m</span>
               </div>
-              <div class="time-pills">${pills}${extraPills}</div>
+              <div class="time-pills">${rows}</div>
             </div>`;
         }).join('');
 
@@ -1114,8 +1147,8 @@
             </div>
             <div class="film-sessions">
               ${venueHtml}
-              ${(hiddenCount > 0 || expanded) && sortedVenues.length > 3
-                ? `<button class="more-btn" data-toggle="${f.id}">${expanded ? 'Show fewer cinemas ↑' : `+ ${hiddenCount} more cinema${hiddenCount > 1 ? 's' : ''} (${f.filteredSessions.length} total showtimes) ↓`}</button>`
+              ${sortedVenues.length > 3
+                ? `<button class="more-btn" data-toggle="${f.id}">${expanded ? 'Collapse extra cinemas ↑' : `+ ${hiddenCount} more cinema${hiddenCount > 1 ? 's' : ''} (${f.filteredSessions.length} total showtimes) ↓`}</button>`
                 : ''}
             </div>
           </article>`;
@@ -1205,11 +1238,21 @@
       else if (state.view === 'agenda') content.innerHTML = renderAgendaView(flatSessions);
       else content.innerHTML = renderVenuesView(flatSessions);
 
+      const expBtn = document.getElementById('expand-all-btn');
+      expBtn.style.display = state.view === 'films' ? 'inline-block' : 'none';
+      expBtn.textContent = state.expandAll ? 'Collapse cinemas' : 'Expand all cinemas';
+
       content.querySelectorAll('[data-toggle]').forEach(btn => {
         btn.addEventListener('click', () => {
           const id = btn.getAttribute('data-toggle');
-          if (state.expandedFilms.has(id)) state.expandedFilms.delete(id);
-          else state.expandedFilms.add(id);
+          if (state.expandAll) {
+            state.expandAll = false;
+            state.expandedFilms = new Set(DATA.films.map(f => f.id).filter(fid => fid !== id));
+          } else if (state.expandedFilms.has(id)) {
+            state.expandedFilms.delete(id);
+          } else {
+            state.expandedFilms.add(id);
+          }
           render();
         });
       });
@@ -1238,6 +1281,12 @@
         btn.classList.add('active');
         render();
       });
+    });
+
+    document.getElementById('expand-all-btn').addEventListener('click', () => {
+      state.expandAll = !state.expandAll;
+      if (!state.expandAll) state.expandedFilms.clear();
+      render();
     });
 
     document.querySelectorAll('.tab-btn').forEach(btn => {

@@ -87,6 +87,16 @@ VENUES: dict[str, dict[str, Any]] = {
         "category": "cineclub",
         "url": "https://www.ermua.es/",
     },
+    "zugaza_durango": {
+        "name": "Cine Zugaza (CineClub Durango)",
+        "city": "Durango",
+        "region": "Bizkaia",
+        "lat": 43.1712,
+        "lon": -2.6319,
+        "drive_min": 31,
+        "category": "cineclub",
+        "url": "https://www.zugazazinema.com/",
+    },
     # Vitoria-Gasteiz (~29 km)
     "artium_vitoria": {
         "name": "Artium Museoa (Filmoteka)",
@@ -319,6 +329,16 @@ VENUES: dict[str, dict[str, Any]] = {
         "drive_min": 66,
         "category": "cineclub",
         "url": "https://www.getxo.eus/",
+    },
+    "serantes_santurtzi": {
+        "name": "Serantes Kultur Aretoa (Cine Club)",
+        "city": "Santurtzi",
+        "region": "Bizkaia",
+        "lat": 43.3292,
+        "lon": -3.0320,
+        "drive_min": 64,
+        "category": "cineclub",
+        "url": "https://www.serantes.com/",
     },
     # Pamplona / Iruña (~67 km)
     "golem_baiona": {
@@ -900,19 +920,25 @@ def parse_kulturklik(start_date: str, end_date: str) -> list[dict[str, Any]]:
         blob = f"{name_es} {desc_es} {it.get('descriptionEu') or ''}"
         has_vose_kw = bool(vose_kw.search(blob))
         is_foreign_lang = lang_code in {"EN", "FR", "DE", "IT", "OO", "VS"}
+        is_known_foreign_cineclub = (
+            ("cineclub" in name_es.lower() or "cine club" in name_es.lower())
+            and any(k in (name_es + " " + desc_es).lower() for k in [
+                "memento", "succederà", "coward", "fatherland", "puedes verlo todo"
+            ])
+        )
         is_tabakalera_or_cineclub = any(
             k in (est + " " + name_es).lower()
-            for k in ["tabakalera", "cineclub", "zineklub", "zinemateka", "cinecito", "zinemabarri", "vídeo-fórum"]
+            for k in ["tabakalera", "cineclub", "cine club", "zineklub", "zinemateka", "cinecito", "zinemabarri", "vídeo-fórum"]
         )
 
-        # Require either explicit VOSE/subtitles mention, foreign language tag, or known VOSE venue/cineclub
-        if not (has_vose_kw or is_foreign_lang):
+        # Require explicit VOSE/subtitles mention, foreign language tag, or verified foreign cineclub title
+        if not (has_vose_kw or is_foreign_lang or is_known_foreign_cineclub):
             continue
         # Exclude Spanish/Basque-language commercial local screenings tagged "VI" (bilingual ES/EU) without VOSE
         if lang_code == "VI" and not has_vose_kw:
             continue
         # Exclude pure Basque/Spanish films at Tabakalera unless foreign/VOSE
-        if lang_code in {"ES", "EU"} and not has_vose_kw and not is_tabakalera_or_cineclub:
+        if lang_code in {"ES", "EU"} and not has_vose_kw and not is_known_foreign_cineclub:
             continue
 
         # Map venue
@@ -923,6 +949,10 @@ def parse_kulturklik(start_date: str, end_date: str) -> list[dict[str, Any]]:
             venue_id = "seminarixoa_bergara"
         elif "ermua" in est_l or "ermua" in mun_l:
             venue_id = "ermua_antzokia"
+        elif "zugaza" in est_l or "durango" in mun_l:
+            venue_id = "zugaza_durango"
+        elif "serantes" in est_l or "santurtzi" in mun_l:
+            venue_id = "serantes_santurtzi"
         elif "cinecito" in est_l or ("vitoria" in mun_l and "artium" not in est_l):
             venue_id = "el_cinecito_vitoria"
         elif "artium" in est_l:
@@ -975,17 +1005,17 @@ def parse_kulturklik(start_date: str, end_date: str) -> list[dict[str, Any]]:
         lang = lang_map.get(lang_code, "other")
         if "alemán" in (name_es + " " + desc_es).lower() or "fukushima" in clean_title.lower() or "karla" in clean_title.lower():
             lang = "de"
-        elif "rigoletto" in clean_title.lower():
+        elif "rigoletto" in clean_title.lower() or "succederà" in clean_title.lower():
             lang = "it"
         elif "comer, beber, amar" in clean_title.lower():
             lang = "zh"
         elif "hope" in clean_title.lower() and "getxo" in mun_l:
             lang = "no"
-        elif "animalia" in clean_title.lower():
+        elif "animalia" in clean_title.lower() or "coward" in clean_title.lower():
             lang = "fr"
         elif "white snail" in clean_title.lower():
             lang = "de"
-        elif "fatherland" in clean_title.lower():
+        elif "fatherland" in clean_title.lower() or "memento" in clean_title.lower():
             lang = "en"
 
         # Poster

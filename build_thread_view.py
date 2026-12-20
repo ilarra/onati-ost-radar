@@ -313,19 +313,43 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     }
     .pills {
       display: flex;
+      flex-direction: column;
+      gap: 3px;
+      margin-top: 3px;
+    }
+    .drow {
+      display: flex;
       flex-wrap: wrap;
-      gap: 4px;
-      margin-top: 2px;
+      align-items: center;
+      gap: 3px;
+    }
+    .dtag {
+      font-family: var(--font-mono, ui-monospace, monospace);
+      font-size: 9.5px;
+      color: var(--muted-foreground, var(--muted));
+      min-width: 68px;
     }
     .pill {
       font-family: var(--font-mono, ui-monospace, monospace);
       font-size: 10px;
-      padding: 2px 6px;
+      padding: 1px 6px;
       border-radius: 5px;
       background: var(--secondary);
       border: 1px solid var(--border);
     }
     .pill:hover { border-color: var(--primary); }
+    .exp-btn {
+      align-self: flex-start;
+      background: none;
+      border: none;
+      color: var(--primary);
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 2px 0;
+      cursor: pointer;
+    }
+    .exp-btn:hover { text-decoration: underline; }
 
     .table-wrap { overflow-x: auto; }
     table {
@@ -425,10 +449,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <div class="ctrl-left">
       <div class="tabs">
         <button class="tbtn active" data-v="films">By Film</button>
-        <button class="tbtn" data-v="agenda">Agenda</button>
+        <button class="tbtn" data-v="agenda">Full Agenda</button>
       </div>
       <select id="s-city"><option value="">All cities</option></select>
       <select id="s-lang"><option value="">All languages</option></select>
+      <button class="chip" id="b-expall">Expand all cinemas</button>
     </div>
     <div class="ctrl-right">
       <input id="s-dist" type="range" min="10" max="80" step="5" value="80" />
@@ -445,7 +470,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
   <script>
     const DATA = __DATA_JSON__;
-    const st = { view: 'films', city: '', lang: 'en', maxKm: 80, range: 'all', date: '', showAll: false };
+    const st = { view: 'films', city: '', lang: 'en', maxKm: 80, range: 'all', date: '', expanded: new Set(), expandAll: false };
     const CAT_COL = {
       cineclub: 'var(--chart-2, #10b981)',
       arthouse: 'var(--chart-1, #f59e0b)',
@@ -594,17 +619,21 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         return;
       }
 
+      const expAllBtn = document.getElementById('b-expall');
+      expAllBtn.style.display = st.view === 'films' ? 'inline-block' : 'none';
+      expAllBtn.textContent = st.expandAll ? 'Collapse cinemas' : 'Expand all cinemas';
+      expAllBtn.classList.toggle('active', st.expandAll);
+
       if (st.view === 'films') {
-        const visible = st.showAll ? films : films.slice(0, 12);
-        const hiddenN = films.length - visible.length;
-        out.innerHTML = `<div class="film-list">` + visible.map(f => {
+        out.innerHTML = `<div class="film-list">` + films.map(f => {
           const byV = new Map();
           for (const s of f.ss) {
             if (!byV.has(s.venue_id)) byV.set(s.venue_id, []);
             byV.get(s.venue_id).push(s);
           }
           const vEntries = [...byV.entries()].sort((a, b) => DATA.venues[a[0]].distance_km - DATA.venues[b[0]].distance_km);
-          const shown = vEntries.slice(0, 2);
+          const isExp = st.expandAll || st.expanded.has(f.id);
+          const shown = isExp ? vEntries : vEntries.slice(0, 2);
           const extraV = vEntries.length - shown.length;
           const meta = [f.year, f.genre, f.runtime ? f.runtime + 'm' : ''].filter(Boolean).join(' · ');
 
@@ -623,28 +652,40 @@ HTML_TEMPLATE = """<!DOCTYPE html>
             <div class="vlist">
               ${shown.map(([vid, ss]) => {
                 const v = DATA.venues[vid];
-                const pills = ss.slice(0, 4).map(s => `<a class="pill" href="${s.ticket_url}" target="_blank" rel="noopener">${fmtD(s.date)} ${s.time}</a>`).join('');
-                const more = ss.length > 4 ? `<span class="pill">+${ss.length-4}</span>` : '';
+                // Group all showtimes by date — zero truncated showtimes
+                const byD = new Map();
+                for (const s of ss) {
+                  if (!byD.has(s.date)) byD.set(s.date, []);
+                  byD.get(s.date).push(s);
+                }
+                const rows = [...byD.entries()].map(([iso, dss]) =>
+                  `<div class="drow"><span class="dtag">${fmtD(iso)}</span>${dss.map(s => `<a class="pill" href="${s.ticket_url}" target="_blank" rel="noopener">${s.time}</a>`).join('')}</div>`
+                ).join('');
                 return `<div>
                   <div class="vrow"><span><span class="vn">${v.name}</span> <span class="vc">· ${v.city}</span></span><span class="vd">${v.distance_km} km</span></div>
-                  <div class="pills">${pills}${more}</div>
+                  <div class="pills">${rows}</div>
                 </div>`;
               }).join('')}
-              ${extraV > 0 ? `<div class="fmeta">+ ${extraV} more cinema${extraV>1?'s':''} (${f.ss.length} total screenings)</div>` : ''}
+              ${vEntries.length > 2 ? `<button class="exp-btn" data-exp="${f.id}">${isExp ? 'Collapse extra cinemas ↑' : `+ ${extraV} more cinema${extraV>1?'s':''} (${f.ss.length} total screenings) ↓`}</button>` : ''}
             </div>
           </div>`;
-        }).join('') + `</div>` + (films.length > 12 ? `
-          <div class="show-more-wrap">
-            <button class="show-more-btn" id="toggle-all">${st.showAll ? 'Show fewer films ↑' : `Show all ${films.length} films (+${hiddenN} more in late Dec & Jan 2027) ↓`}</button>
-          </div>` : '');
-        document.getElementById('toggle-all')?.addEventListener('click', () => {
-          st.showAll = !st.showAll;
+        }).join('') + `</div>`;
+        out.querySelectorAll('[data-exp]').forEach(btn => btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-exp');
+          if (st.expandAll) {
+            st.expandAll = false;
+            st.expanded = new Set(films.map(x => x.id).filter(x => x !== id));
+          } else if (st.expanded.has(id)) {
+            st.expanded.delete(id);
+          } else {
+            st.expanded.add(id);
+          }
           render();
-        });
+        }));
       } else {
         const sorted = [...flat].sort((a, b) =>
           a.s.date.localeCompare(b.s.date) || a.s.time.localeCompare(b.s.time) || a.v.distance_km - b.v.distance_km
-        ).slice(0, 80);
+        );
         out.innerHTML = `<div class="table-wrap"><table>
           <thead><tr><th>Date</th><th>Time</th><th>Film</th><th>Lang</th><th>Venue</th><th>Dist</th></tr></thead>
           <tbody>${sorted.map(({ f, s, v }) => `
@@ -692,6 +733,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       b.classList.add('active');
       render();
     }));
+    document.getElementById('b-expall').addEventListener('click', () => {
+      st.expandAll = !st.expandAll;
+      if (!st.expandAll) st.expanded.clear();
+      render();
+    });
     document.querySelectorAll('.tbtn').forEach(b => b.addEventListener('click', () => {
       st.view = b.getAttribute('data-v');
       document.querySelectorAll('.tbtn').forEach(x => x.classList.remove('active'));
