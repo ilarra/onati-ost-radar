@@ -1,81 +1,81 @@
 {
-  "generated_at": "2026-12-20T14:52:13+00:00",
+  "generated_at": "2026-12-24T15:59:36+00:00",
   "origin": {
     "name": "Oñati",
     "lat": 43.0333,
     "lon": -2.4167
   },
   "radius_km": 80.0,
-  "window_start": "2026-12-20",
-  "window_end": "2027-01-19",
+  "window_start": "2026-12-24",
+  "window_end": "2027-01-23",
   "window_days": 30,
   "summary": {
-    "film_count": 31,
-    "session_count": 227,
-    "venue_count": 30,
-    "city_count": 16,
+    "film_count": 34,
+    "session_count": 261,
+    "venue_count": 26,
+    "city_count": 14,
     "closest_km": 9.4
   },
   "sources": [
     {
       "source": "filmoteca_navarra",
       "ok": true,
-      "films": 2,
-      "sessions": 2
+      "films": 1,
+      "sessions": 1
     },
     {
       "source": "filmoteka_vasca",
       "ok": true,
-      "films": 1,
-      "sessions": 4
+      "films": 2,
+      "sessions": 8
     },
     {
       "source": "golem_alhondiga",
       "ok": true,
-      "films": 6,
-      "sessions": 23
+      "films": 5,
+      "sessions": 29
     },
     {
       "source": "golem_baiona",
       "ok": true,
-      "films": 3,
+      "films": 2,
       "sessions": 12
     },
     {
       "source": "golem_la_morea",
       "ok": true,
       "films": 2,
-      "sessions": 18
+      "sessions": 2
     },
     {
       "source": "golem_yamaguchi",
       "ok": true,
-      "films": 2,
-      "sessions": 7
+      "films": 4,
+      "sessions": 24
     },
     {
       "source": "kulturklik",
       "ok": true,
-      "films": 20,
-      "sessions": 20
+      "films": 21,
+      "sessions": 21
     },
     {
       "source": "sade_vos",
       "ok": true,
-      "films": 7,
-      "sessions": 36
+      "films": 9,
+      "sessions": 66
     },
     {
       "source": "whatson_bilbao",
       "ok": true,
-      "films": 9,
-      "sessions": 84
+      "films": 8,
+      "sessions": 88
     },
     {
       "source": "whatson_donostia",
       "ok": true,
-      "films": 6,
-      "sessions": 80
+      "films": 7,
+      "sessions": 77
     }
   ],
   "venues": {
@@ -126,18 +126,6 @@
       "url": "https://www.filmoteka.eus/es/programacion",
       "distance_km": 29.1,
       "id": "artium_vitoria"
-    },
-    "el_cinecito_vitoria": {
-      "name": "El Cinecito",
-      "city": "Vitoria-Gasteiz",
-      "region": "Álava",
-      "lat": 42.8469,
-      "lon": -2.6725,
-      "drive_min": 42,
-      "category": "cineclub",
-      "url": "https://www.vitoria-gasteiz.org/",
-      "distance_km": 29.4,
-      "id": "el_cinecito_vitoria"
     },
     "cinesa_urbil": {
       "name": "Cinesa Urbil",
@@ -235,18 +223,6 @@
       "distance_km": 48.7,
       "id": "okendo_donostia"
     },
-    "golem_alhondiga": {
-      "name": "Golem Alhóndiga (Azkuna Zentroa)",
-      "city": "Bilbao",
-      "region": "Bizkaia",
-      "lat": 43.2597,
-      "lon": -2.9369,
-      "drive_min": 54,
-      "category": "arthouse",
-      "url": "https://www.golem.es/golem/golem-alhondiga",
-      "distance_km": 49.1,
-      "id": "golem_alhondiga"
-    },
     "cinesa_garbera": {
       "name": "Cinesa Luxe Garbera",
       "city": "Donostia",
@@ -259,17 +235,17 @@
       "distance_km": 49.1,
       "id": "cinesa_garbera"
     },
-    "cineclub_fas_bilbao": {
-      "name": "Salón Indautxu (Cineclub Fas)",
+    "golem_alhondiga": {
+      "name": "Golem Alhóndiga (Azkuna Zentroa)",
       "city": "Bilbao",
       "region": "Bizkaia",
-      "lat": 43.2602,
-      "lon": -2.9419,
-      "drive_min": 55,
-      "category": "cineclub",
-      "url": "https://www.cineclubfas.com/",
-      "distance_km": 49.5,
-      "id": "cineclub_fas_bilbao"
+      "lat": 43.2597,
+      "lon": -2.9369,
+      "drive_min": 54,
+      "category": "arthouse",
+      "url": "https://www.golem.es/golem/golem-alhondiga",
+      "distance_km": 49.1,
+      "id": "golem_alhondiga"
     },
     "bellas_artes_bilbao": {
       "name": "Museo de Bellas Artes (Filmoteka)",
@@ -294,18 +270,6 @@
       "url": "https://www.cinesa.es/cines/zubiarte/",
       "distance_km": 49.9,
       "id": "cinesa_zubiarte"
-    },
-    "niessen_errenteria": {
-      "name": "Niessen Zinemak",
-      "city": "Errenteria",
-      "region": "Gipuzkoa",
-      "lat": 43.3125,
-      "lon": -1.8992,
-      "drive_min": 58,
-      "category": "arthouse",
-      "url": "https://www.niessenzinemak.com/",
-      "distance_km": 52.2,
-      "id": "niessen_errenteria"
     },
     "cinesa_max_ocio": {
       "name": "Cinesa Max Ocio",
@@ -366,18 +330,6 @@
       "url": "https://www.serantes.com/",
       "distance_km": 59.8,
       "id": "serantes_santurtzi"
-    },
-    "ocine_mendibil": {
-      "name": "Ocine Mendibil",
-      "city": "Irun",
-      "region": "Gipuzkoa",
-      "lat": 43.3382,
-      "lon": -1.7897,
-      "drive_min": 65,
-      "category": "multiplex",
-      "url": "https://www.ocinemendibil.es/",
-      "distance_km": 61.1,
-      "id": "ocine_mendibil"
     },
     "hondarribia_kultura": {
       "name": "Itsas Etxea Auditoriuma",
@@ -442,157 +394,6 @@
   },
   "films": [
     {
-      "id": "fatherland",
-      "title": "Fatherland",
-      "title_es": "Fatherland",
-      "year": 2026,
-      "origin": "PL",
-      "lang": "en",
-      "runtime": 82,
-      "genre": "Drama, History",
-      "score": 7.1,
-      "is_new": false,
-      "poster": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
-      "synopsis": "Fatherland se centra en la relación entre el escritor Thomas Mann, ganador del Premio Nobel, y su hija Erika, actriz, escritora y piloto de rallies. En el verano de 1949, en pleno auge de la Guerra Fría, padre e hija emprenden un exigente y emotivo viaje por carretera en un…",
-      "info_url": "https://whatson.movie/listings/fatherland/",
-      "sessions": [
-        {
-          "venue_id": "golem_yamaguchi",
-          "date": "2026-12-20",
-          "time": "19:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261220",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-20",
-          "time": "19:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "trueba_donostia",
-          "date": "2026-12-20",
-          "time": "19:45",
-          "version": "VOSE",
-          "ticket_url": "https://trueba.admit-one.eu/seats/33970/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-21",
-          "time": "19:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "trueba_donostia",
-          "date": "2026-12-22",
-          "time": "17:30",
-          "version": "VOSE",
-          "ticket_url": "https://trueba.admit-one.eu/seats/33980/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "golem_yamaguchi",
-          "date": "2026-12-22",
-          "time": "19:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261222",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "golem_yamaguchi",
-          "date": "2026-12-23",
-          "time": "19:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261223",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-23",
-          "time": "19:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "trueba_donostia",
-          "date": "2026-12-23",
-          "time": "19:45",
-          "version": "VOSE",
-          "ticket_url": "https://trueba.admit-one.eu/seats/33982/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "trueba_donostia",
-          "date": "2026-12-23",
-          "time": "22:00",
-          "version": "VOSE",
-          "ticket_url": "https://trueba.admit-one.eu/seats/33984/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "seminarixoa_bergara",
-          "date": "2027-01-06",
-          "time": "20:00",
-          "version": "VOSE / JBA",
-          "ticket_url": "https://seminarixoa.eus/es/gertaera/fatherland/",
-          "source": "Kulturklik (Euskadi Open Data)",
-          "cycle": "Cineclub de Bergara"
-        }
-      ],
-      "lang_label": "English",
-      "min_distance_km": 9.4,
-      "first_date": "2026-12-20",
-      "last_date": "2027-01-06",
-      "session_count": 11,
-      "cities": [
-        "Bergara",
-        "Donostia",
-        "Bilbao",
-        "Pamplona / Iruña"
-      ]
-    },
-    {
-      "id": "eat-drink-man-woman",
-      "title": "Comer, beber, amar",
-      "title_es": "El Cinecito: \"Comer, beber, amar\"",
-      "year": null,
-      "origin": "",
-      "lang": "zh",
-      "runtime": null,
-      "genre": "El Cinecito",
-      "score": null,
-      "is_new": false,
-      "poster": "https://opendata.euskadi.eus/contenidos/evento/2026121209075724/es_def/images/Untitled1.jpg",
-      "synopsis": "Screened at El Cinecito (El Cinecito).",
-      "info_url": "https://www.instagram.com/p/DgaIbjGiMxZ/?img_index=4",
-      "sessions": [
-        {
-          "venue_id": "el_cinecito_vitoria",
-          "date": "2026-12-20",
-          "time": "19:00",
-          "version": "VOSE / JBA",
-          "ticket_url": "https://www.instagram.com/p/DgaIbjGiMxZ/?img_index=4",
-          "source": "Kulturklik (Euskadi Open Data)",
-          "cycle": "El Cinecito"
-        }
-      ],
-      "lang_label": "Mandarin",
-      "min_distance_km": 29.4,
-      "first_date": "2026-12-20",
-      "last_date": "2026-12-20",
-      "session_count": 1,
-      "cities": [
-        "Vitoria-Gasteiz"
-      ]
-    },
-    {
       "id": "dune-part-three",
       "title": "Dune: Part Three",
       "title_es": "Dune: Parte tres",
@@ -600,533 +401,13 @@
       "origin": "US",
       "lang": "en",
       "runtime": 151,
-      "genre": "Science Fiction, Adventure",
-      "score": 7.3,
+      "genre": "Science Fiction, Drama, Action",
+      "score": 7.5,
       "is_new": true,
       "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his r",
       "info_url": "https://whatson.movie/listings/dune-part-three/",
       "sessions": [
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-20",
-          "time": "12:20",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "yelmo_artea",
-          "date": "2026-12-20",
-          "time": "13:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-20",
-          "time": "16:20",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-20",
-          "time": "17:10",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "ocine_mendibil",
-          "date": "2026-12-20",
-          "time": "18:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.ocinemendibil.es/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-20",
-          "time": "18:15",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143151/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-20",
-          "time": "18:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261220",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "principe_donostia",
-          "date": "2026-12-20",
-          "time": "19:00",
-          "version": "VOSE",
-          "ticket_url": "https://principe.admit-one.eu/seats/188376/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-20",
-          "time": "19:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-20",
-          "time": "19:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_zubiarte",
-          "date": "2026-12-20",
-          "time": "19:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-20",
-          "time": "20:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-20",
-          "time": "21:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_artea",
-          "date": "2026-12-20",
-          "time": "21:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-20",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_baiona",
-          "date": "2026-12-20",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261220",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-20",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261220",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-21",
-          "time": "16:20",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-21",
-          "time": "17:10",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "ocine_mendibil",
-          "date": "2026-12-21",
-          "time": "18:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.ocinemendibil.es/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-21",
-          "time": "18:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261221",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "principe_donostia",
-          "date": "2026-12-21",
-          "time": "19:00",
-          "version": "VOSE",
-          "ticket_url": "https://principe.admit-one.eu/seats/188383/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-21",
-          "time": "19:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-21",
-          "time": "19:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_zubiarte",
-          "date": "2026-12-21",
-          "time": "19:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-21",
-          "time": "20:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-21",
-          "time": "21:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_artea",
-          "date": "2026-12-21",
-          "time": "21:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-21",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_baiona",
-          "date": "2026-12-21",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261221",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-21",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261221",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-22",
-          "time": "17:10",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "ocine_mendibil",
-          "date": "2026-12-22",
-          "time": "18:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.ocinemendibil.es/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-22",
-          "time": "18:15",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143172/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-22",
-          "time": "18:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261222",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "principe_donostia",
-          "date": "2026-12-22",
-          "time": "19:00",
-          "version": "VOSE",
-          "ticket_url": "https://principe.admit-one.eu/seats/188397/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-22",
-          "time": "19:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-22",
-          "time": "19:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_zubiarte",
-          "date": "2026-12-22",
-          "time": "19:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-22",
-          "time": "20:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-22",
-          "time": "21:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_artea",
-          "date": "2026-12-22",
-          "time": "21:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-22",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_baiona",
-          "date": "2026-12-22",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261222",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-22",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261222",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-23",
-          "time": "12:20",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_zubiarte",
-          "date": "2026-12-23",
-          "time": "12:25",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-23",
-          "time": "12:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-23",
-          "time": "16:20",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_zubiarte",
-          "date": "2026-12-23",
-          "time": "16:20",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-23",
-          "time": "17:10",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "ocine_mendibil",
-          "date": "2026-12-23",
-          "time": "18:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.ocinemendibil.es/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-23",
-          "time": "18:15",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143159/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-23",
-          "time": "18:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261223",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "principe_donostia",
-          "date": "2026-12-23",
-          "time": "19:00",
-          "version": "VOSE",
-          "ticket_url": "https://principe.admit-one.eu/seats/188390/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-23",
-          "time": "19:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-23",
-          "time": "19:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-23",
-          "time": "20:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-23",
-          "time": "21:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-23",
-          "time": "21:15",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143160/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "yelmo_artea",
-          "date": "2026-12-23",
-          "time": "21:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-23",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_baiona",
-          "date": "2026-12-23",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261223",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-23",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261223",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "principe_donostia",
-          "date": "2026-12-23",
-          "time": "22:00",
-          "version": "VOSE",
-          "ticket_url": "https://principe.admit-one.eu/seats/188499/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
         {
           "venue_id": "yelmo_megapark",
           "date": "2026-12-24",
@@ -1158,20 +439,371 @@
           "version": "VOSE",
           "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261224",
           "source": "Cines Golem"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-25",
+          "time": "18:15",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143264/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-25",
+          "time": "18:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-25",
+          "time": "20:30",
+          "version": "VOSE",
+          "ticket_url": "https://principe.admit-one.eu/seats/188542/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_baiona",
+          "date": "2026-12-25",
+          "time": "20:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261225",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-25",
+          "time": "21:00",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-25",
+          "time": "21:00",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "cinesa_zubiarte",
+          "date": "2026-12-26",
+          "time": "12:05",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_artea",
+          "date": "2026-12-26",
+          "time": "15:45",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-26",
+          "time": "16:45",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143246/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-26",
+          "time": "18:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-26",
+          "time": "18:30",
+          "version": "VOSE",
+          "ticket_url": "https://principe.admit-one.eu/seats/188575/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-26",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_baiona",
+          "date": "2026-12-26",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261226",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "cinesa_urbil",
+          "date": "2026-12-27",
+          "time": "12:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/urbil/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "yelmo_artea",
+          "date": "2026-12-27",
+          "time": "14:20",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_artea",
+          "date": "2026-12-27",
+          "time": "15:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-27",
+          "time": "16:45",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143351/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-27",
+          "time": "18:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-27",
+          "time": "18:30",
+          "version": "VOSE",
+          "ticket_url": "https://principe.admit-one.eu/seats/188602/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-27",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_baiona",
+          "date": "2026-12-27",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261227",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "yelmo_artea",
+          "date": "2026-12-28",
+          "time": "15:45",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-28",
+          "time": "16:45",
+          "version": "V.O.S.",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143415/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-28",
+          "time": "17:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-28",
+          "time": "18:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-28",
+          "time": "18:30",
+          "version": "VOSE",
+          "ticket_url": "https://principe.admit-one.eu/seats/188653/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-28",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_baiona",
+          "date": "2026-12-28",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261228",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "yelmo_artea",
+          "date": "2026-12-29",
+          "time": "15:45",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-29",
+          "time": "16:45",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143394/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-29",
+          "time": "18:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-29",
+          "time": "18:30",
+          "version": "VOSE",
+          "ticket_url": "https://principe.admit-one.eu/seats/188673/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-29",
+          "time": "21:00",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-29",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_baiona",
+          "date": "2026-12-29",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261229",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "cinesa_zubiarte",
+          "date": "2026-12-30",
+          "time": "12:00",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_artea",
+          "date": "2026-12-30",
+          "time": "15:45",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-30",
+          "time": "16:45",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143374/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-30",
+          "time": "17:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-30",
+          "time": "18:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-30",
+          "time": "18:30",
+          "version": "VOSE",
+          "ticket_url": "https://principe.admit-one.eu/seats/188629/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-30",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_baiona",
+          "date": "2026-12-30",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261230",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-31",
+          "time": "17:15",
+          "version": "V.O.S.",
+          "ticket_url": "https://principe.admit-one.eu/seats/188693/?language=ESP",
+          "source": "SADE Cines"
         }
       ],
       "lang_label": "English",
       "min_distance_km": 41.5,
-      "first_date": "2026-12-20",
-      "last_date": "2026-12-24",
-      "session_count": 69,
+      "first_date": "2026-12-24",
+      "last_date": "2026-12-31",
+      "session_count": 48,
       "cities": [
         "Usurbil",
         "Donostia",
         "Bilbao",
         "Barakaldo",
         "Leioa",
-        "Irun",
         "Pamplona / Iruña",
         "Cordovilla (Pamplona)"
       ]
@@ -1185,660 +817,12 @@
       "lang": "en",
       "runtime": 152,
       "genre": "Science Fiction, Action, Adventure",
-      "score": 6.7,
+      "score": 6.6,
       "is_new": true,
       "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've eve",
       "info_url": "https://whatson.movie/listings/avengers-doomsday/",
       "sessions": [
-        {
-          "venue_id": "yelmo_artea",
-          "date": "2026-12-20",
-          "time": "12:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-20",
-          "time": "12:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-20",
-          "time": "15:25",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-20",
-          "time": "16:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-20",
-          "time": "16:45",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-20",
-          "time": "17:00",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143145/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-20",
-          "time": "17:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-20",
-          "time": "17:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261220",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "principe_donostia",
-          "date": "2026-12-20",
-          "time": "19:15",
-          "version": "VOSE",
-          "ticket_url": "https://principe.admit-one.eu/seats/188378/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-20",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-20",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143146/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_zubiarte",
-          "date": "2026-12-20",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-20",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-20",
-          "time": "20:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261220",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-20",
-          "time": "21:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-20",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_baiona",
-          "date": "2026-12-20",
-          "time": "21:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261220",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-20",
-          "time": "22:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_artea",
-          "date": "2026-12-20",
-          "time": "22:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-21",
-          "time": "15:50",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-21",
-          "time": "16:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_zubiarte",
-          "date": "2026-12-21",
-          "time": "16:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-21",
-          "time": "16:45",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-21",
-          "time": "17:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-21",
-          "time": "17:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261221",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "ocine_mendibil",
-          "date": "2026-12-21",
-          "time": "18:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.ocinemendibil.es/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-21",
-          "time": "19:10",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "principe_donostia",
-          "date": "2026-12-21",
-          "time": "19:15",
-          "version": "VOSE",
-          "ticket_url": "https://principe.admit-one.eu/seats/188385/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-21",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_zubiarte",
-          "date": "2026-12-21",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-21",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-21",
-          "time": "20:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261221",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-21",
-          "time": "21:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-21",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_baiona",
-          "date": "2026-12-21",
-          "time": "21:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261221",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-21",
-          "time": "22:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_artea",
-          "date": "2026-12-21",
-          "time": "22:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-22",
-          "time": "15:50",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-22",
-          "time": "16:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_zubiarte",
-          "date": "2026-12-22",
-          "time": "16:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-22",
-          "time": "16:45",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-22",
-          "time": "17:00",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143167/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-22",
-          "time": "17:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-22",
-          "time": "17:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261222",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "ocine_mendibil",
-          "date": "2026-12-22",
-          "time": "18:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.ocinemendibil.es/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-22",
-          "time": "19:10",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "principe_donostia",
-          "date": "2026-12-22",
-          "time": "19:15",
-          "version": "VOSE",
-          "ticket_url": "https://principe.admit-one.eu/seats/188398/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-22",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-22",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143168/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_zubiarte",
-          "date": "2026-12-22",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-22",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-22",
-          "time": "20:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261222",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-22",
-          "time": "21:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-22",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_baiona",
-          "date": "2026-12-22",
-          "time": "21:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261222",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-22",
-          "time": "22:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_artea",
-          "date": "2026-12-22",
-          "time": "22:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-23",
-          "time": "12:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-23",
-          "time": "12:20",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_zubiarte",
-          "date": "2026-12-23",
-          "time": "12:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-23",
-          "time": "15:25",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-23",
-          "time": "15:50",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-23",
-          "time": "16:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-23",
-          "time": "16:45",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-23",
-          "time": "17:00",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143153/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-23",
-          "time": "17:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-23",
-          "time": "17:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261223",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "ocine_mendibil",
-          "date": "2026-12-23",
-          "time": "18:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.ocinemendibil.es/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_garbera",
-          "date": "2026-12-23",
-          "time": "19:10",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/garbera/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "principe_donostia",
-          "date": "2026-12-23",
-          "time": "19:15",
-          "version": "VOSE",
-          "ticket_url": "https://principe.admit-one.eu/seats/188392/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_urbil",
-          "date": "2026-12-23",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/urbil/",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-23",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143154/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "cinesa_zubiarte",
-          "date": "2026-12-23",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-23",
-          "time": "20:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_la_morea",
-          "date": "2026-12-23",
-          "time": "20:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261223",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "cinesa_max_ocio",
-          "date": "2026-12-23",
-          "time": "21:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-23",
-          "time": "21:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_baiona",
-          "date": "2026-12-23",
-          "time": "21:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261223",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "yelmo_megapark",
-          "date": "2026-12-23",
-          "time": "22:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "yelmo_artea",
-          "date": "2026-12-23",
-          "time": "22:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "principe_donostia",
-          "date": "2026-12-23",
-          "time": "22:15",
-          "version": "VOSE",
-          "ticket_url": "https://principe.admit-one.eu/seats/188507/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
         {
           "venue_id": "yelmo_megapark",
           "date": "2026-12-24",
@@ -1854,6 +838,14 @@
           "version": "VOSE",
           "ticket_url": "https://www.cinesa.es/cines/garbera/",
           "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-24",
+          "time": "16:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
         },
         {
           "venue_id": "principe_donostia",
@@ -1886,22 +878,927 @@
           "version": "VOSE",
           "ticket_url": "https://www.golem.es/golem/golem-la-morea/20261224",
           "source": "Cines Golem"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-25",
+          "time": "18:00",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143262/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-25",
+          "time": "20:45",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-25",
+          "time": "21:00",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143263/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-25",
+          "time": "21:00",
+          "version": "VOSE",
+          "ticket_url": "https://principe.admit-one.eu/seats/188555/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-25",
+          "time": "21:00",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-25",
+          "time": "21:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_artea",
+          "date": "2026-12-25",
+          "time": "21:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "cinesa_zubiarte",
+          "date": "2026-12-25",
+          "time": "21:25",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_baiona",
+          "date": "2026-12-25",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261225",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "cinesa_urbil",
+          "date": "2026-12-26",
+          "time": "12:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/urbil/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_zubiarte",
+          "date": "2026-12-26",
+          "time": "12:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "cinesa_garbera",
+          "date": "2026-12-26",
+          "time": "14:05",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/garbera/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-26",
+          "time": "16:30",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143245/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-26",
+          "time": "19:30",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143236/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-26",
+          "time": "19:45",
+          "version": "VOSE",
+          "ticket_url": "https://principe.admit-one.eu/seats/188567/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-26",
+          "time": "20:45",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_artea",
+          "date": "2026-12-26",
+          "time": "21:05",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-26",
+          "time": "21:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-26",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_baiona",
+          "date": "2026-12-26",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261226",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "cinesa_urbil",
+          "date": "2026-12-27",
+          "time": "12:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/urbil/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_zubiarte",
+          "date": "2026-12-27",
+          "time": "12:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "cinesa_garbera",
+          "date": "2026-12-27",
+          "time": "14:05",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/garbera/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-27",
+          "time": "16:30",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143350/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-27",
+          "time": "19:30",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143343/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-27",
+          "time": "19:45",
+          "version": "VOSE",
+          "ticket_url": "https://principe.admit-one.eu/seats/188594/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-27",
+          "time": "20:45",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_artea",
+          "date": "2026-12-27",
+          "time": "21:05",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-27",
+          "time": "21:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-27",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_baiona",
+          "date": "2026-12-27",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261227",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-28",
+          "time": "16:30",
+          "version": "V.O.S.",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143411/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-28",
+          "time": "19:30",
+          "version": "V.O.S.",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143406/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-28",
+          "time": "19:45",
+          "version": "VOSE",
+          "ticket_url": "https://principe.admit-one.eu/seats/188647/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-28",
+          "time": "20:45",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_artea",
+          "date": "2026-12-28",
+          "time": "21:05",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-28",
+          "time": "21:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-28",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_baiona",
+          "date": "2026-12-28",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261228",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-29",
+          "time": "16:30",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143393/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-29",
+          "time": "19:30",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143388/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-29",
+          "time": "19:45",
+          "version": "VOSE",
+          "ticket_url": "https://principe.admit-one.eu/seats/188667/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-29",
+          "time": "20:45",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_artea",
+          "date": "2026-12-29",
+          "time": "21:05",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-29",
+          "time": "21:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-29",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_baiona",
+          "date": "2026-12-29",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261229",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "cinesa_urbil",
+          "date": "2026-12-30",
+          "time": "12:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/urbil/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_zubiarte",
+          "date": "2026-12-30",
+          "time": "12:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/zubiarte/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "cinesa_garbera",
+          "date": "2026-12-30",
+          "time": "14:05",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/garbera/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-30",
+          "time": "16:30",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143373/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-30",
+          "time": "19:30",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143366/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-30",
+          "time": "19:45",
+          "version": "VOSE",
+          "ticket_url": "https://principe.admit-one.eu/seats/188621/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-30",
+          "time": "20:45",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_artea",
+          "date": "2026-12-30",
+          "time": "21:05",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-30",
+          "time": "21:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-30",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_baiona",
+          "date": "2026-12-30",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261230",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "principe_donostia",
+          "date": "2026-12-31",
+          "time": "17:15",
+          "version": "V.O.S.",
+          "ticket_url": "https://principe.admit-one.eu/seats/188687/?language=ESP",
+          "source": "SADE Cines"
         }
       ],
       "lang_label": "English",
       "min_distance_km": 41.5,
-      "first_date": "2026-12-20",
-      "last_date": "2026-12-24",
-      "session_count": 87,
+      "first_date": "2026-12-24",
+      "last_date": "2026-12-31",
+      "session_count": 66,
       "cities": [
         "Usurbil",
         "Donostia",
         "Bilbao",
         "Barakaldo",
         "Leioa",
-        "Irun",
         "Pamplona / Iruña",
         "Cordovilla (Pamplona)"
+      ]
+    },
+    {
+      "id": "you-can-see-everything",
+      "title": "You Can See Everything",
+      "title_es": "Puedes verlo todo",
+      "year": 2026,
+      "origin": "US",
+      "lang": "en",
+      "runtime": 175,
+      "genre": "Documentary",
+      "score": 8.3,
+      "is_new": false,
+      "poster": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+      "synopsis": "Treinta y cuatro días antes de ingresar once años en prisión por fraude, Elizabeth Holmes, la famosa fundadora de la empresa tecnológica de análisis de sangre Theranos, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un…",
+      "info_url": "https://whatson.movie/listings/you-can-see-everything/",
+      "sessions": [
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-25",
+          "time": "18:00",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-25",
+          "time": "20:15",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_urbil",
+          "date": "2026-12-25",
+          "time": "20:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/urbil/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-25",
+          "time": "21:00",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-25",
+          "time": "21:00",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261225",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-25",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-26",
+          "time": "16:30",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-26",
+          "time": "19:00",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-26",
+          "time": "20:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-26",
+          "time": "20:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261226",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "cinesa_urbil",
+          "date": "2026-12-26",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/urbil/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-26",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-27",
+          "time": "16:30",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-27",
+          "time": "19:00",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-27",
+          "time": "20:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-27",
+          "time": "20:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261227",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "cinesa_urbil",
+          "date": "2026-12-27",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/urbil/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-27",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-28",
+          "time": "20:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-28",
+          "time": "20:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261228",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "cinesa_urbil",
+          "date": "2026-12-28",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/urbil/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-28",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-29",
+          "time": "16:30",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-29",
+          "time": "19:00",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-29",
+          "time": "20:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-29",
+          "time": "20:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261229",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "cinesa_urbil",
+          "date": "2026-12-29",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/urbil/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-29",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "cinesa_urbil",
+          "date": "2026-12-30",
+          "time": "12:20",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/urbil/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-30",
+          "time": "16:30",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-30",
+          "time": "19:00",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-30",
+          "time": "20:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-30",
+          "time": "20:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261230",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "cinesa_urbil",
+          "date": "2026-12-30",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/urbil/",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-30",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "seminarixoa_bergara",
+          "date": "2027-01-13",
+          "time": "20:00",
+          "version": "VOSE / JBA",
+          "ticket_url": "https://seminarixoa.eus/es/gertaera/puedes-verlo-todo/",
+          "source": "Kulturklik (Euskadi Open Data)",
+          "cycle": "Cineclub de Bergara"
+        }
+      ],
+      "lang_label": "English",
+      "min_distance_km": 9.4,
+      "first_date": "2026-12-25",
+      "last_date": "2027-01-13",
+      "session_count": 36,
+      "cities": [
+        "Bergara",
+        "Usurbil",
+        "Donostia",
+        "Bilbao",
+        "Barakaldo",
+        "Pamplona / Iruña"
+      ]
+    },
+    {
+      "id": "fatherland",
+      "title": "Fatherland",
+      "title_es": "Fatherland",
+      "year": 2026,
+      "origin": "PL",
+      "lang": "de",
+      "runtime": 82,
+      "genre": "Drama, History",
+      "score": 7.0,
+      "is_new": false,
+      "poster": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+      "synopsis": "Fatherland se centra en la relación entre el escritor Thomas Mann, ganador del Premio Nobel, y su hija Erika, actriz, escritora y piloto de rallies. En el verano de 1949, en pleno auge de la Guerra Fría, padre e hija emprenden un exigente y emotivo viaje por carretera en un…",
+      "info_url": "https://whatson.movie/listings/fatherland/",
+      "sessions": [
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-25",
+          "time": "18:15",
+          "version": "VOSE",
+          "ticket_url": "https://trueba.admit-one.eu/seats/33989/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-25",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://trueba.admit-one.eu/seats/33990/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-26",
+          "time": "17:00",
+          "version": "VOSE",
+          "ticket_url": "https://trueba.admit-one.eu/seats/33992/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-26",
+          "time": "20:00",
+          "version": "VOSE",
+          "ticket_url": "https://trueba.admit-one.eu/seats/33994/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-27",
+          "time": "17:00",
+          "version": "VOSE",
+          "ticket_url": "https://trueba.admit-one.eu/seats/33997/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-27",
+          "time": "20:00",
+          "version": "VOSE",
+          "ticket_url": "https://trueba.admit-one.eu/seats/33999/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-29",
+          "time": "17:00",
+          "version": "VOSE",
+          "ticket_url": "https://trueba.admit-one.eu/seats/34001/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-29",
+          "time": "20:00",
+          "version": "VOSE",
+          "ticket_url": "https://trueba.admit-one.eu/seats/34003/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-30",
+          "time": "17:00",
+          "version": "VOSE",
+          "ticket_url": "https://trueba.admit-one.eu/seats/34005/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-30",
+          "time": "20:00",
+          "version": "VOSE",
+          "ticket_url": "https://trueba.admit-one.eu/seats/34007/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "seminarixoa_bergara",
+          "date": "2027-01-06",
+          "time": "20:00",
+          "version": "VOSE / JBA",
+          "ticket_url": "https://seminarixoa.eus/es/gertaera/fatherland/",
+          "source": "Kulturklik (Euskadi Open Data)",
+          "cycle": "Cineclub de Bergara"
+        }
+      ],
+      "lang_label": "German",
+      "min_distance_km": 9.4,
+      "first_date": "2026-12-25",
+      "last_date": "2027-01-06",
+      "session_count": 11,
+      "cities": [
+        "Bergara",
+        "Donostia"
       ]
     },
     {
@@ -1912,8 +1809,8 @@
       "origin": "US",
       "lang": "en",
       "runtime": 122,
-      "genre": "Comedy, Drama",
-      "score": 8.0,
+      "genre": "Drama, Comedy",
+      "score": 7.9,
       "is_new": false,
       "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
       "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
@@ -1921,39 +1818,55 @@
       "sessions": [
         {
           "venue_id": "golem_alhondiga",
-          "date": "2026-12-20",
-          "time": "12:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-20",
-          "time": "16:45",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143202/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "golem_yamaguchi",
-          "date": "2026-12-20",
-          "time": "19:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261220",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-20",
+          "date": "2026-12-25",
           "time": "20:15",
           "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143204/?language=ESP",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-25",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261225",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-26",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261226",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-26",
+          "time": "22:00",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143252/?language=ESP",
           "source": "whatson.movie (san-sebastian)"
         },
         {
           "venue_id": "golem_alhondiga",
-          "date": "2026-12-20",
+          "date": "2026-12-26",
+          "time": "22:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-27",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261227",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-27",
           "time": "21:40",
           "version": "VOSE",
           "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
@@ -1961,90 +1874,66 @@
         },
         {
           "venue_id": "golem_yamaguchi",
-          "date": "2026-12-21",
-          "time": "19:15",
+          "date": "2026-12-28",
+          "time": "21:30",
           "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261221",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261228",
           "source": "Cines Golem"
         },
         {
           "venue_id": "golem_alhondiga",
-          "date": "2026-12-21",
+          "date": "2026-12-28",
           "time": "21:40",
           "version": "VOSE",
           "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
           "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-22",
-          "time": "16:45",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143212/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
         },
         {
           "venue_id": "golem_yamaguchi",
-          "date": "2026-12-22",
-          "time": "19:15",
+          "date": "2026-12-29",
+          "time": "21:30",
           "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261222",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261229",
           "source": "Cines Golem"
         },
         {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-22",
-          "time": "20:15",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143214/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
           "venue_id": "golem_alhondiga",
-          "date": "2026-12-22",
+          "date": "2026-12-29",
           "time": "21:40",
           "version": "VOSE",
           "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
           "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-23",
-          "time": "16:45",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143224/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
         },
         {
           "venue_id": "golem_yamaguchi",
-          "date": "2026-12-23",
-          "time": "19:15",
+          "date": "2026-12-30",
+          "time": "21:30",
           "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261223",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261230",
           "source": "Cines Golem"
         },
         {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-23",
-          "time": "20:15",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143226/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
           "venue_id": "golem_alhondiga",
-          "date": "2026-12-23",
+          "date": "2026-12-30",
           "time": "21:40",
           "version": "VOSE",
           "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
           "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-30",
+          "time": "22:00",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143380/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
         }
       ],
       "lang_label": "English",
       "min_distance_km": 45.9,
-      "first_date": "2026-12-20",
-      "last_date": "2026-12-23",
-      "session_count": 15,
+      "first_date": "2026-12-25",
+      "last_date": "2026-12-30",
+      "session_count": 14,
       "cities": [
         "Donostia",
         "Bilbao",
@@ -2067,99 +1956,375 @@
       "info_url": "https://whatson.movie/listings/wild-horse-nine/",
       "sessions": [
         {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-20",
-          "time": "19:00",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-20",
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-25",
           "time": "19:45",
           "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143199/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "golem_baiona",
-          "date": "2026-12-20",
-          "time": "22:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261220",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261225",
           "source": "Cines Golem"
         },
         {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-21",
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-26",
           "time": "19:15",
           "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_baiona",
-          "date": "2026-12-21",
-          "time": "22:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261221",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261226",
           "source": "Cines Golem"
         },
         {
           "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-22",
-          "time": "19:45",
+          "date": "2026-12-26",
+          "time": "22:00",
           "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143209/?language=ESP",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143398/?language=ESP",
           "source": "whatson.movie (san-sebastian)"
         },
         {
-          "venue_id": "golem_baiona",
-          "date": "2026-12-22",
-          "time": "22:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261222",
-          "source": "Cines Golem"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-23",
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-27",
           "time": "19:15",
           "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-23",
-          "time": "19:45",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143220/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "antiguo_berri_donostia",
-          "date": "2026-12-23",
-          "time": "22:15",
-          "version": "VOSE",
-          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143222/?language=ESP",
-          "source": "whatson.movie (san-sebastian)"
-        },
-        {
-          "venue_id": "golem_baiona",
-          "date": "2026-12-23",
-          "time": "22:15",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-baiona/20261223",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261227",
           "source": "Cines Golem"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-28",
+          "time": "19:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261228",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-29",
+          "time": "19:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261229",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-30",
+          "time": "19:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261230",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-30",
+          "time": "22:00",
+          "version": "VOSE",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143399/?language=ESP",
+          "source": "whatson.movie (san-sebastian)"
         }
       ],
       "lang_label": "English",
       "min_distance_km": 45.9,
-      "first_date": "2026-12-20",
-      "last_date": "2026-12-23",
-      "session_count": 11,
+      "first_date": "2026-12-25",
+      "last_date": "2026-12-30",
+      "session_count": 8,
+      "cities": [
+        "Donostia",
+        "Pamplona / Iruña"
+      ]
+    },
+    {
+      "id": "it-will-happen-tonight",
+      "title": "It Will Happen Tonight",
+      "title_es": "Sucederá esta noche",
+      "year": 2026,
+      "origin": "IT",
+      "lang": "it",
+      "runtime": 103,
+      "genre": "Drama, Romance, Comedy",
+      "score": 6.4,
+      "is_new": true,
+      "poster": "https://image.tmdb.org/t/p/w500/g4c8HGej6x1bJxcsQdqL3rbzinY.jpg",
+      "synopsis": "In Oslo, Thea and Matteo are awaiting the birth of their child. Meanwhile, in Mumbai, Charles asks Greta to marry him in public. Seven years",
+      "info_url": "https://whatson.movie/listings/it-will-happen-tonight/",
+      "sessions": [
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-25",
+          "time": "20:45",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-26",
+          "time": "19:15",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-26",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-26",
+          "time": "22:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-27",
+          "time": "19:15",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-27",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-28",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-29",
+          "time": "19:15",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-29",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-30",
+          "time": "19:15",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-30",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://sadecines.com/fls/cartelera/vos",
+          "source": "whatson.movie (san-sebastian)"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-30",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
+          "source": "whatson.movie (bilbao)"
+        }
+      ],
+      "lang_label": "Italian",
+      "min_distance_km": 45.9,
+      "first_date": "2026-12-25",
+      "last_date": "2026-12-30",
+      "session_count": 12,
+      "cities": [
+        "Donostia",
+        "Bilbao"
+      ]
+    },
+    {
+      "id": "sucedera-esta-noche",
+      "title": "Sucederá esta noche",
+      "title_es": "Sucederá esta noche",
+      "year": null,
+      "origin": "",
+      "lang": "other",
+      "runtime": null,
+      "genre": "",
+      "score": null,
+      "is_new": false,
+      "poster": "https://sadecines.com/xmlposdata/movieimg/sade-6791.jpg",
+      "synopsis": "",
+      "info_url": "https://sadecines.com/es/antiguo-berri/sucedera-esta-noche-vos/ids6791/",
+      "sessions": [
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-25",
+          "time": "20:45",
+          "version": "V.O.S.",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143257/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-25",
+          "time": "22:00",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261225",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-26",
+          "time": "19:15",
+          "version": "V.O.S.",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143238/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-26",
+          "time": "21:30",
+          "version": "V.O.S.",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143237/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-26",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261226",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-26",
+          "time": "22:15",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga/20261226",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-27",
+          "time": "19:15",
+          "version": "V.O.S.",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143338/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-27",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261227",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-27",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga/20261227",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-28",
+          "time": "19:15",
+          "version": "V.O.S.",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143401/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-28",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261228",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-28",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga/20261228",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-29",
+          "time": "19:15",
+          "version": "V.O.S.",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143383/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-29",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261229",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-29",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga/20261229",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-30",
+          "time": "19:15",
+          "version": "V.O.S.",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143361/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "antiguo_berri_donostia",
+          "date": "2026-12-30",
+          "time": "21:30",
+          "version": "V.O.S.",
+          "ticket_url": "https://antiguoberri.admit-one.eu/seats/143367/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "golem_yamaguchi",
+          "date": "2026-12-30",
+          "time": "21:30",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-yamaguchi/20261230",
+          "source": "Cines Golem"
+        },
+        {
+          "venue_id": "golem_alhondiga",
+          "date": "2026-12-30",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.golem.es/golem/golem-alhondiga/20261230",
+          "source": "Cines Golem"
+        }
+      ],
+      "lang_label": "Original / Multi",
+      "min_distance_km": 45.9,
+      "first_date": "2026-12-25",
+      "last_date": "2026-12-30",
+      "session_count": 19,
       "cities": [
         "Donostia",
         "Bilbao",
@@ -2167,250 +2332,129 @@
       ]
     },
     {
-      "id": "yellow-letters",
-      "title": "Yellow Letters",
-      "title_es": "Cartas de estado",
-      "year": 2026,
-      "origin": "DE",
-      "lang": "de",
-      "runtime": 128,
-      "genre": "Drama",
-      "score": 7.0,
-      "is_new": false,
-      "poster": "https://image.tmdb.org/t/p/w500/8Sxp3QIdamyoAfgLsUaGCQ1Z1ID.jpg",
-      "synopsis": "The marriage of Derya and Aziz is under pressure after losing their jobs because of state arbitrariness and moving to Istanbul to live with",
-      "info_url": "https://whatson.movie/listings/yellow-letters/",
-      "sessions": [
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-20",
-          "time": "21:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-21",
-          "time": "21:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-22",
-          "time": "21:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        },
-        {
-          "venue_id": "golem_alhondiga",
-          "date": "2026-12-23",
-          "time": "21:40",
-          "version": "VOSE",
-          "ticket_url": "https://www.golem.es/golem/golem-alhondiga",
-          "source": "whatson.movie (bilbao)"
-        }
-      ],
-      "lang_label": "German",
-      "min_distance_km": 49.1,
-      "first_date": "2026-12-20",
-      "last_date": "2026-12-23",
-      "session_count": 4,
-      "cities": [
-        "Bilbao"
-      ]
-    },
-    {
-      "id": "white-snail",
-      "title": "White Snail",
-      "title_es": "Kresala Zinekluba: \"WHITE SNAIL\"",
+      "id": "puedes-verlo-todo-you-can-see-everything",
+      "title": "Puedes verlo todo: You can see everything",
+      "title_es": "Puedes verlo todo: You can see everything",
       "year": null,
       "origin": "",
-      "lang": "de",
-      "runtime": null,
-      "genre": "Kresala Zinekluba",
-      "score": null,
-      "is_new": false,
-      "poster": "https://opendata.euskadi.eus/contenidos/evento/2026112610034941/es_def/images/133.jpg",
-      "synopsis": "Masha, una modelo que busca el trabajo de sus sueños en China, y Misha, un pintor que trabaja en un depósito de cadáveres, entablan una relación profunda y",
-      "info_url": "https://kresalazinekluba.com/2026/11/24/abendua-diciembre-4/",
-      "sessions": [
-        {
-          "venue_id": "trueba_donostia",
-          "date": "2026-12-22",
-          "time": "19:30",
-          "version": "VOSE / JBA",
-          "ticket_url": "https://kresalazinekluba.com/2026/11/24/abendua-diciembre-4/",
-          "source": "Kulturklik (Euskadi Open Data)",
-          "cycle": "Kresala Zinekluba"
-        }
-      ],
-      "lang_label": "German",
-      "min_distance_km": 48.3,
-      "first_date": "2026-12-22",
-      "last_date": "2026-12-22",
-      "session_count": 1,
-      "cities": [
-        "Donostia"
-      ]
-    },
-    {
-      "id": "el-mensaje",
-      "title": "El Mensaje",
-      "title_es": "Cineclub Fas: \"EL MENSAJE\"",
-      "year": null,
-      "origin": "",
-      "lang": "es",
-      "runtime": null,
-      "genre": "Cineclub Fas",
-      "score": null,
-      "is_new": false,
-      "poster": "https://opendata.euskadi.eus/contenidos/evento/2026121812313867/es_def/images/49.jpg",
-      "synopsis": "El mensaje · Argentina/España/Uruguay · 2025 · 91 min · Dir.: Iván Fund · V.O.S.C. +Premio XIII KORTeN! 2026: Ultramarino, Maren Zubeldia / Silvina Guglielmotti +Mención Especial XIII KORTeN! 2026: Natura fugit, Jesus Mari Lazkano Inv.: Lorenzo Damián García, Maren Zubeldia,…",
-      "info_url": "https://www.salonactosindautxu.com/",
-      "sessions": [
-        {
-          "venue_id": "cineclub_fas_bilbao",
-          "date": "2026-12-22",
-          "time": "19:45",
-          "version": "VOSE / JBA",
-          "ticket_url": "https://www.salonactosindautxu.com/",
-          "source": "Kulturklik (Euskadi Open Data)",
-          "cycle": "Cineclub Fas"
-        }
-      ],
-      "lang_label": "Spanish",
-      "min_distance_km": 49.5,
-      "first_date": "2026-12-22",
-      "last_date": "2026-12-22",
-      "session_count": 1,
-      "cities": [
-        "Bilbao"
-      ]
-    },
-    {
-      "id": "tab-egon-schiele",
-      "title": "Tabù - Egon Schiele",
-      "title_es": "Tabù - Egon Schiele",
-      "year": 2026,
-      "origin": "IT",
-      "lang": "it",
+      "lang": "other",
       "runtime": null,
       "genre": "",
       "score": null,
       "is_new": false,
-      "poster": "https://image.tmdb.org/t/p/w500/6OFnyiyjT27hddDD0sBnWW9o6YR.jpg",
-      "synopsis": "A documentary on Egon Schiele (1890–1918), whose short, restless life produced hundreds of paintings and thousands of works on paper, and ke",
-      "info_url": "https://whatson.movie/listings/tabu-egon-schiele/",
+      "poster": "https://sadecines.com/xmlposdata/movieimg/sade-6788.jpg",
+      "synopsis": "",
+      "info_url": "https://sadecines.com/es/trueba/puedes-verlo-todo-you-can-see-everything-vos/ids6788/",
       "sessions": [
         {
-          "venue_id": "niessen_errenteria",
-          "date": "2026-12-22",
-          "time": "19:45",
-          "version": "VOSE",
-          "ticket_url": "https://www.niessenzinemak.com/",
-          "source": "whatson.movie (san-sebastian)"
-        }
-      ],
-      "lang_label": "Italian",
-      "min_distance_km": 52.2,
-      "first_date": "2026-12-22",
-      "last_date": "2026-12-22",
-      "session_count": 1,
-      "cities": [
-        "Errenteria"
-      ]
-    },
-    {
-      "id": "the-fortune-cookie-billy-wilder",
-      "title": "The Fortune Cookie, Billy Wilder",
-      "title_es": "The Fortune Cookie, Billy Wilder",
-      "year": null,
-      "origin": "",
-      "lang": "en",
-      "runtime": null,
-      "genre": "Cineclub",
-      "score": null,
-      "is_new": false,
-      "poster": "",
-      "synopsis": "Jack Lemmon y Walter Matthau son la pareja protagonista de En bandeja de plata ( The Fortune Cookie , 1966), vitriólica comedia con la que prosigue el ciclo Nosferatu dedicado a Billy Wilder. Harry Hinkle, cámara de televisión, tiene un choque fortuito con un jugador de fútbol…",
-      "info_url": "https://www.tabakalera.eus/es/fortune-cookie-billy-wilder",
-      "sessions": [
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-25",
+          "time": "18:00",
+          "version": "V.O.S.",
+          "ticket_url": "https://trueba.admit-one.eu/seats/33988/?language=ESP",
+          "source": "SADE Cines"
+        },
         {
-          "venue_id": "donostia_kultura",
-          "date": "2026-12-23",
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-25",
+          "time": "20:15",
+          "version": "V.O.S.",
+          "ticket_url": "https://trueba.admit-one.eu/seats/33987/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-26",
+          "time": "16:30",
+          "version": "V.O.S.",
+          "ticket_url": "https://trueba.admit-one.eu/seats/33991/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-26",
           "time": "19:00",
-          "version": "VOSE / JBA",
-          "ticket_url": "https://www.tabakalera.eus/es/fortune-cookie-billy-wilder",
-          "source": "Kulturklik (Euskadi Open Data)",
-          "cycle": "Cineclub"
+          "version": "V.O.S.",
+          "ticket_url": "https://trueba.admit-one.eu/seats/33993/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-27",
+          "time": "16:30",
+          "version": "V.O.S.",
+          "ticket_url": "https://trueba.admit-one.eu/seats/33996/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-27",
+          "time": "19:00",
+          "version": "V.O.S.",
+          "ticket_url": "https://trueba.admit-one.eu/seats/33998/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-29",
+          "time": "16:30",
+          "version": "V.O.S.",
+          "ticket_url": "https://trueba.admit-one.eu/seats/34000/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-29",
+          "time": "19:00",
+          "version": "V.O.S.",
+          "ticket_url": "https://trueba.admit-one.eu/seats/34002/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-30",
+          "time": "16:30",
+          "version": "V.O.S.",
+          "ticket_url": "https://trueba.admit-one.eu/seats/34004/?language=ESP",
+          "source": "SADE Cines"
+        },
+        {
+          "venue_id": "trueba_donostia",
+          "date": "2026-12-30",
+          "time": "19:00",
+          "version": "V.O.S.",
+          "ticket_url": "https://trueba.admit-one.eu/seats/34006/?language=ESP",
+          "source": "SADE Cines"
         }
       ],
-      "lang_label": "English",
-      "min_distance_km": 47.6,
-      "first_date": "2026-12-23",
-      "last_date": "2026-12-23",
-      "session_count": 1,
+      "lang_label": "Original / Multi",
+      "min_distance_km": 48.3,
+      "first_date": "2026-12-25",
+      "last_date": "2026-12-30",
+      "session_count": 10,
       "cities": [
         "Donostia"
       ]
     },
     {
-      "id": "los-monaguillos",
-      "title": "Los monaguillos (Ministranci, Polonia, 2024)",
-      "title_es": "Los monaguillos (Ministranci, Polonia, 2024)",
-      "year": 2024,
-      "origin": "",
-      "lang": "pl",
-      "runtime": null,
-      "genre": "Muestra de cine polaco II",
-      "score": null,
-      "is_new": false,
-      "poster": "",
-      "synopsis": "Screened in original version with Spanish subtitles at Filmoteca de Navarra (Muestra de cine polaco II).",
-      "info_url": "https://www.filmotecanavarra.com/es/evento.asp?past=0&IdPrograma=2855",
-      "sessions": [
-        {
-          "venue_id": "filmoteca_navarra",
-          "date": "2026-12-23",
-          "time": "19:00",
-          "version": "VOSE (Filmoteca)",
-          "ticket_url": "https://www.filmotecanavarra.com/es/evento.asp?past=0&IdPrograma=2855",
-          "source": "Filmoteca de Navarra",
-          "cycle": "Muestra de cine polaco II"
-        }
-      ],
-      "lang_label": "Polish",
-      "min_distance_km": 66.6,
-      "first_date": "2026-12-23",
-      "last_date": "2026-12-23",
-      "session_count": 1,
-      "cities": [
-        "Pamplona / Iruña"
-      ]
-    },
-    {
-      "id": "you-can-see-everything",
-      "title": "You Can See Everything",
-      "title_es": "Puedes verlo todo",
+      "id": "jumanji-open-world",
+      "title": "Jumanji: Open World",
+      "title_es": "Jumanji: Mundo abierto",
       "year": 2026,
       "origin": "US",
       "lang": "en",
-      "runtime": 175,
-      "genre": "Documentary",
-      "score": 8.3,
-      "is_new": false,
-      "poster": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-      "synopsis": "Treinta y cuatro días antes de ingresar once años en prisión por fraude, Elizabeth Holmes, la famosa fundadora de la empresa tecnológica de análisis de sangre Theranos, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un…",
-      "info_url": "https://whatson.movie/listings/you-can-see-everything/",
+      "runtime": 121,
+      "genre": "Adventure, Comedy, Fantasy, Action",
+      "score": 7.6,
+      "is_new": true,
+      "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its consol",
+      "info_url": "https://whatson.movie/listings/jumanji-open-world/",
       "sessions": [
         {
           "venue_id": "cinesa_max_ocio",
           "date": "2026-12-25",
-          "time": "21:30",
+          "time": "21:40",
           "version": "VOSE",
           "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
           "source": "whatson.movie (bilbao)"
@@ -2418,28 +2462,58 @@
         {
           "venue_id": "cinesa_max_ocio",
           "date": "2026-12-26",
-          "time": "21:30",
+          "time": "21:40",
           "version": "VOSE",
           "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
           "source": "whatson.movie (bilbao)"
         },
         {
-          "venue_id": "seminarixoa_bergara",
-          "date": "2027-01-13",
-          "time": "20:00",
-          "version": "VOSE / JBA",
-          "ticket_url": "https://seminarixoa.eus/es/gertaera/puedes-verlo-todo/",
-          "source": "Kulturklik (Euskadi Open Data)",
-          "cycle": "Cineclub de Bergara"
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-27",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-28",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-29",
+          "time": "21:00",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-29",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
+        },
+        {
+          "venue_id": "cinesa_max_ocio",
+          "date": "2026-12-30",
+          "time": "21:40",
+          "version": "VOSE",
+          "ticket_url": "https://www.cinesa.es/cines/max-ocio/",
+          "source": "whatson.movie (bilbao)"
         }
       ],
       "lang_label": "English",
-      "min_distance_km": 9.4,
+      "min_distance_km": 55.2,
       "first_date": "2026-12-25",
-      "last_date": "2027-01-13",
-      "session_count": 3,
+      "last_date": "2026-12-30",
+      "session_count": 7,
       "cities": [
-        "Bergara",
         "Barakaldo"
       ]
     },
@@ -2475,6 +2549,39 @@
       "session_count": 1,
       "cities": [
         "Hondarribia"
+      ]
+    },
+    {
+      "id": "bts-world-tour-arirang-in-jakarta",
+      "title": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+      "title_es": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+      "year": 2026,
+      "origin": "KR",
+      "lang": "ko",
+      "runtime": 180,
+      "genre": "Music",
+      "score": null,
+      "is_new": true,
+      "poster": "https://image.tmdb.org/t/p/w500/gEMCs6RPDJFSAFkc9JXxhaL0AGV.jpg",
+      "synopsis": "End the year with a spectacular finale: BTS LIVE in cinemas. The record-breaking journey continues as BTS’s history-making tour across Asia",
+      "info_url": "https://whatson.movie/listings/bts-world-tour-arirang-in-jakarta/",
+      "sessions": [
+        {
+          "venue_id": "yelmo_megapark",
+          "date": "2026-12-29",
+          "time": "12:45",
+          "version": "VOSE",
+          "ticket_url": "https://www.yelmocines.es/",
+          "source": "whatson.movie (bilbao)"
+        }
+      ],
+      "lang_label": "Korean",
+      "min_distance_km": 55.7,
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "session_count": 1,
+      "cities": [
+        "Barakaldo"
       ]
     },
     {
@@ -2881,39 +2988,6 @@
       ]
     },
     {
-      "id": "hamlet",
-      "title": "Hamlet",
-      "title_es": "Hamlet",
-      "year": 1996,
-      "origin": "US",
-      "lang": "en",
-      "runtime": 242,
-      "genre": "Drama",
-      "score": 7.3,
-      "is_new": false,
-      "poster": "https://image.tmdb.org/t/p/w500/ilurgUOp6SCl4cuhfjctj1qxlfZ.jpg",
-      "synopsis": "Hamlet, Prince of Denmark, returns home to find his father murdered and his mother now marrying the murderer... his uncle. Meanwhile, war is",
-      "info_url": "https://whatson.movie/listings/hamlet/",
-      "sessions": [
-        {
-          "venue_id": "yelmo_artea",
-          "date": "2027-01-14",
-          "time": "19:30",
-          "version": "VOSE",
-          "ticket_url": "https://www.yelmocines.es/",
-          "source": "whatson.movie (bilbao)"
-        }
-      ],
-      "lang_label": "English",
-      "min_distance_km": 57.5,
-      "first_date": "2027-01-14",
-      "last_date": "2027-01-14",
-      "session_count": 1,
-      "cities": [
-        "Leioa"
-      ]
-    },
-    {
       "id": "hamnet",
       "title": "Hamnet",
       "title_es": "Zinemabarri: \"Hamnet\"",
@@ -3081,6 +3155,240 @@
       "session_count": 1,
       "cities": [
         "Bilbao"
+      ]
+    },
+    {
+      "id": "minotauro",
+      "title": "Minotauro",
+      "title_es": "Cineclub de Bergara: \"MINOTAURO\"",
+      "year": null,
+      "origin": "",
+      "lang": "other",
+      "runtime": null,
+      "genre": "Cineclub de Bergara",
+      "score": null,
+      "is_new": false,
+      "poster": "https://opendata.euskadi.eus/contenidos/evento/2026121613285574/es_def/images/69.jpg",
+      "synopsis": "Rusia, 2022. Cuando Gleb, un empresario de éxito, se ve acorralado por las crecientes presiones corporativas y un mundo cada vez más inestable, la vida ordenada que ha construido comienza a desmoronarse, precipitándolo hacia la",
+      "info_url": "https://seminarixoa.eus/es/gertaera/minotauro/",
+      "sessions": [
+        {
+          "venue_id": "seminarixoa_bergara",
+          "date": "2027-01-20",
+          "time": "20:00",
+          "version": "VOSE / JBA",
+          "ticket_url": "https://seminarixoa.eus/es/gertaera/minotauro/",
+          "source": "Kulturklik (Euskadi Open Data)",
+          "cycle": "Cineclub de Bergara"
+        }
+      ],
+      "lang_label": "Original / Multi",
+      "min_distance_km": 9.4,
+      "first_date": "2027-01-20",
+      "last_date": "2027-01-20",
+      "session_count": 1,
+      "cities": [
+        "Bergara"
+      ]
+    },
+    {
+      "id": "brief-encounter",
+      "title": "Brief Encounter",
+      "title_es": "Brief Encounter -Breve encuentro-",
+      "year": 1945,
+      "origin": "",
+      "lang": "en",
+      "runtime": null,
+      "genre": "Cine y Ciencia 2027",
+      "score": null,
+      "is_new": false,
+      "poster": "https://filmoteka.eus/media/uploads/actividades/home_/fotograma_breve_encuentro.jpg",
+      "synopsis": "Directed by David Lean (1945). Screened in original version with subtitles as part of Cine y Ciencia 2027 (Euskadiko Filmategia).",
+      "info_url": "https://filmoteka.eus/es/programacion/brief-encounter-breve-encuentro",
+      "sessions": [
+        {
+          "venue_id": "artium_vitoria",
+          "date": "2027-01-20",
+          "time": "19:00",
+          "version": "VOSE (Filmoteka)",
+          "ticket_url": "https://filmoteka.eus/es/programacion/brief-encounter-breve-encuentro",
+          "source": "Euskadiko Filmategia",
+          "cycle": "Cine y Ciencia 2027"
+        },
+        {
+          "venue_id": "golem_baiona",
+          "date": "2027-01-21",
+          "time": "19:00",
+          "version": "VOSE (Filmoteka)",
+          "ticket_url": "https://filmoteka.eus/es/programacion/brief-encounter-breve-encuentro",
+          "source": "Euskadiko Filmategia",
+          "cycle": "Cine y Ciencia 2027"
+        },
+        {
+          "venue_id": "tabakalera_donostia",
+          "date": "2027-01-22",
+          "time": "19:00",
+          "version": "VOSE (Filmoteka)",
+          "ticket_url": "https://filmoteka.eus/es/programacion/brief-encounter-breve-encuentro",
+          "source": "Euskadiko Filmategia",
+          "cycle": "Cine y Ciencia 2027"
+        },
+        {
+          "venue_id": "bellas_artes_bilbao",
+          "date": "2027-01-23",
+          "time": "19:00",
+          "version": "VOSE (Filmoteka)",
+          "ticket_url": "https://filmoteka.eus/es/programacion/brief-encounter-breve-encuentro",
+          "source": "Euskadiko Filmategia",
+          "cycle": "Cine y Ciencia 2027"
+        }
+      ],
+      "lang_label": "English",
+      "min_distance_km": 29.1,
+      "first_date": "2027-01-20",
+      "last_date": "2027-01-23",
+      "session_count": 4,
+      "cities": [
+        "Vitoria-Gasteiz",
+        "Donostia",
+        "Bilbao",
+        "Pamplona / Iruña"
+      ]
+    },
+    {
+      "id": "il-decameron",
+      "title": "Il Decameron",
+      "title_es": "\"Il Decameron\" (Pier Paolo Pasolini)",
+      "year": null,
+      "origin": "",
+      "lang": "other",
+      "runtime": null,
+      "genre": "Tabakalera",
+      "score": null,
+      "is_new": false,
+      "poster": "https://opendata.euskadi.eus/contenidos/evento/2026121505103581/es_def/images/51.jpg",
+      "synopsis": "Miren Artetxe realizará una introducción en euskera de 20 minutos antes de comenzar la película. Il Decameron , Pier Paolo Pasolini, Italia, Francia, Alemania Occidental, 1971, 111’ Il Decamerón fue la primera entrega de la “trilogía de la vida” del director Pier Paolo Pasolini.…",
+      "info_url": "https://www.tabakalera.eus/es/il-decameron-pier-paolo-pasolini",
+      "sessions": [
+        {
+          "venue_id": "tabakalera_donostia",
+          "date": "2027-01-21",
+          "time": "19:00",
+          "version": "VOSE / JBA",
+          "ticket_url": "https://www.tabakalera.eus/es/il-decameron-pier-paolo-pasolini",
+          "source": "Kulturklik (Euskadi Open Data)",
+          "cycle": "Tabakalera"
+        }
+      ],
+      "lang_label": "Original / Multi",
+      "min_distance_km": 47.6,
+      "first_date": "2027-01-21",
+      "last_date": "2027-01-21",
+      "session_count": 1,
+      "cities": [
+        "Donostia"
+      ]
+    },
+    {
+      "id": "crimson-gold",
+      "title": "Crimson Gold",
+      "title_es": "Zinemabarri: \"Crimson Gold\"",
+      "year": null,
+      "origin": "",
+      "lang": "other",
+      "runtime": null,
+      "genre": "Zinemabarri",
+      "score": null,
+      "is_new": false,
+      "poster": "https://opendata.euskadi.eus/contenidos/evento/2026121105010641/es_def/images/26.jpg",
+      "synopsis": "Cuando su amigo Ali le muestra el contenido de un bolso extraviado que contiene el recibo de la compra de un collar, a Hussein el precio le resulta inimaginable. Su sentimiento de inferioridad crece cuando él y su amigo son confundidos con ladronzuelos de poca monta y también…",
+      "info_url": "https://getxo-kultura.eus/es/agenda/crimson-gold/",
+      "sessions": [
+        {
+          "venue_id": "muxikebarri_getxo",
+          "date": "2027-01-21",
+          "time": "19:00",
+          "version": "VOSE / JBA",
+          "ticket_url": "https://getxo-kultura.eus/es/agenda/crimson-gold/",
+          "source": "Kulturklik (Euskadi Open Data)",
+          "cycle": "Zinemabarri"
+        }
+      ],
+      "lang_label": "Original / Multi",
+      "min_distance_km": 59.4,
+      "first_date": "2027-01-21",
+      "last_date": "2027-01-21",
+      "session_count": 1,
+      "cities": [
+        "Getxo"
+      ]
+    },
+    {
+      "id": "die-kleine-hexe",
+      "title": "Die kleine hexe",
+      "title_es": "Cine Infantil: \"Die kleine hexe\"",
+      "year": null,
+      "origin": "",
+      "lang": "other",
+      "runtime": null,
+      "genre": "Cine Infantil",
+      "score": null,
+      "is_new": false,
+      "poster": "https://opendata.euskadi.eus/contenidos/evento/2026121505080648/es_def/images/66.jpg",
+      "synopsis": "Proyección de la película Die kleine hexe (Alemania) del director Mike Schaerer . La pequeña bruja sólo tiene 127 años, y es demasiado joven para poder acudir a la asamblea nacional de brujas. Además ella quiere no sólo ser simplemente una bruja, sino una muy buena. Esta…",
+      "info_url": "https://www.donostiakultura.eus/es/agenda/die-kleine-hexe-cas",
+      "sessions": [
+        {
+          "venue_id": "donostia_kultura",
+          "date": "2027-01-22",
+          "time": "17:30",
+          "version": "VOSE / JBA",
+          "ticket_url": "https://www.donostiakultura.eus/es/agenda/die-kleine-hexe-cas",
+          "source": "Kulturklik (Euskadi Open Data)",
+          "cycle": "Cine Infantil"
+        }
+      ],
+      "lang_label": "Original / Multi",
+      "min_distance_km": 47.6,
+      "first_date": "2027-01-22",
+      "last_date": "2027-01-22",
+      "session_count": 1,
+      "cities": [
+        "Donostia"
+      ]
+    },
+    {
+      "id": "soylent-green",
+      "title": "Soylent Green",
+      "title_es": "\"Soylent Green\" (Richard Fleischer)",
+      "year": null,
+      "origin": "",
+      "lang": "other",
+      "runtime": null,
+      "genre": "Tabakalera",
+      "score": null,
+      "is_new": false,
+      "poster": "https://opendata.euskadi.eus/contenidos/evento/2026121505094659/es_def/images/56.jpg",
+      "synopsis": "Soylent Green (Cuando el destino nos alcance) , Richard Fleischer, EUA, 1973, 97' Presentada en Sección Oficial en 1973, la película, enmarcada en el ciclo Una mirada climática en el cine, trata de un Nueva York ficticio (año 2022) en el que la población, de unos cuarenta…",
+      "info_url": "https://www.tabakalera.eus/es/soylent-green-richard-fleischer",
+      "sessions": [
+        {
+          "venue_id": "tabakalera_donostia",
+          "date": "2027-01-23",
+          "time": "19:00",
+          "version": "VOSE / JBA",
+          "ticket_url": "https://www.tabakalera.eus/es/soylent-green-richard-fleischer",
+          "source": "Kulturklik (Euskadi Open Data)",
+          "cycle": "Tabakalera"
+        }
+      ],
+      "lang_label": "Original / Multi",
+      "min_distance_km": 47.6,
+      "first_date": "2027-01-23",
+      "last_date": "2027-01-23",
+      "session_count": 1,
+      "cities": [
+        "Donostia"
       ]
     }
   ]
